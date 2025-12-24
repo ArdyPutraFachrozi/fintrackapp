@@ -43,14 +43,20 @@ Aplikasi manajemen keuangan berbasis web yang dibangun dengan Laravel untuk memb
 
 ## 📸 Screenshot
 
+### Login
+[Login](Login.png)
+
+### Register
+[Register](Register.png)
+
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+[Dashboard](Dashboard.png)
 
 ### Halaman Tabungan
-![Tabungan](screenshots/tabungan.png)
+[Tabungan](Tabungan.png)
 
 ### Profil Pengguna
-![Profil](screenshots/profil.png)
+[Profil](Profil.png)
 
 ## 💻 Persyaratan Sistem
 
