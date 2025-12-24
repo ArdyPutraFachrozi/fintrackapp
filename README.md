@@ -56,7 +56,7 @@ Aplikasi manajemen keuangan berbasis web yang dibangun dengan Laravel untuk memb
 [Tabungan](Tabungan.png)
 
 ### Profil Pengguna
-[Profil](Profil.png)
+[Profile](Profile.png)
 
 ## 💻 Persyaratan Sistem
 
