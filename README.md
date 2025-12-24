@@ -43,8 +43,6 @@ Aplikasi manajemen keuangan berbasis web yang dibangun dengan Laravel untuk memb
 
 ## 📸 Screenshot
 
-> **Catatan**: Tambahkan screenshot aplikasi Anda di sini untuk memberikan preview yang lebih baik.
-
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
